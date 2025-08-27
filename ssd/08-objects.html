@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>objects</title>
+</head>
+
+<body>
+  <script>
+
+    //synatx to create a object, here product is object name and property of object is inside {}.
+    //objects let us use and group multiple values together
+    //JSON= javascript object notation buil in object in JS
+
+    //JSON.stringify() => how javascript object is converted to JSON
+
+    //JSON.parse() => used to convert JSON into JS object
+
+    /*const product = {
+      name: 'Socks',//property value pair
+       price: 1090
+    };
+    console.log(product);
+    console.log(product.price);
+
+    product.name = 'cotton Socks';
+    console.log(product);
+
+    product.newProperty = true;
+    console.log(product);
+
+    delete product.newProperty;
+    console.log(product);*/
+
+
+    const product2 = {
+      name: 'shirt',
+      ['delivery-time']: '1 day',
+      rating: {
+        stars: 4.5,
+        count: 87
+      },
+      fun: function function1(){
+        console.log('function inside object');
+      }
+    };
+    console.log(product2);
+    console.log(product2['name']);
+    console.log(product2 ['delivery-time']);
+    console.log(product2.rating.count);
+    product2.fun();
+
+    console.log(typeof console.log);
+
+
+    console.log(JSON.stringify(product2));
+    const jsonstring = JSON.stringify(product2);
+    console.log(JSON.parse(jsonstring));
+  </script>
+</body>
+
+</html>

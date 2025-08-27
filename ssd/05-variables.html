@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Variables</title>
+  </head>
+  <body>
+    <script>
+      //Let creates a variable, and let cannot be used as a variable name
+      //$ and _ speacial characters to use in front of variable name
+      //name cant start with number as itll think variable is a number
+
+      let variable1 = 3;
+      console.log(variable1);
+
+      let calculation = 2+2 ;
+      console.log(calculation);
+      console.log(calculation + 2);
+
+      let result = calculation +2 ;
+      console.log(result);
+
+      let message = 'Hello';
+      console.log(message);
+
+      //let is not used to reassign a variable value to reassign value direct krovupdate
+      variable1 = 5;
+      console.log(variable1);
+
+      variable1 = variable1 + 1;
+      console.log(variable1);
+
+      //const variables cannot be changed later and are constant, why? to make sure variable vale is fixed nd to make code safer
+      const variable2 = 3;
+
+      //variable var can be changed later and is not const, but is not used due to some problems
+      var variable3 = 3;
+
+      console.log(typeof message);
+    </script>
+  </body>
+</html>
