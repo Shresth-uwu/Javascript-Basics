@@ -37,5 +37,5 @@ Each file/folder covers different topics such as variables, functions, objects, 
 ## 🚀 How to Run
 1. Clone this repository  
    ```bash
-   git clone https://github.com/<Shresth-uwu>/javascript-basics.git
+   git clone https://github.com/Shresth-uwu/javascript-basics.git
 
